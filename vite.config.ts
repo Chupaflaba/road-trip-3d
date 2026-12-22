@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves the site under /road-trip-3d/. Other hosts use the root.
+    base: process.env.GITHUB_PAGES === 'true' ? '/road-trip-3d/' : '/',
     plugins: [
       react(),
       tailwindcss(),
